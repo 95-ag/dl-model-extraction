@@ -1,5 +1,7 @@
 # Model Extraction Attacks
 
+**Case study:** [aishwaryaganesan.vercel.app/work/model-extraction-attacks](https://aishwaryaganesan.vercel.app/work/model-extraction-attacks)
+
 [`door.py`](./door.py) contains the main experiment code. The final project report is available [here](./DL_Project_Group_42_v1.1.pdf).
 
 ## About
